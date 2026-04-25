@@ -1,0 +1,28 @@
+{
+  "name": "천안문화행사",
+  "short_name": "천안문화",
+  "description": "천안의 문화행사를 찾아보세요",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#5C6BC0",
+  "theme_color": "#5C6BC0",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["entertainment", "lifestyle"],
+  "lang": "ko",
+  "dir": "ltr"
+}
